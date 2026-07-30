@@ -23,6 +23,7 @@ export default function Home() {
     try {
       if (isCreatingProjectRef.current) return false;
       isCreatingProjectRef.current = true;
+
       const newId = Date.now().toString();
       const name = `Residence ${newId}`;
 
